@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Limelight&display=swap');
+
+*{
+  margin: 0;
+  padding: 0;
+}
+
+canvas{
+  max-height: 80vh;
+}
+
+h1{ 
+  font-size: 400%; 
+  color: limegreen;
+  padding-bottom: 0.5rem 50px;
+  text-align: center;
+  padding-top: 80px;
+}
+
+p{
+	text-align:center;
+	margin-top:2rem;
+	font-size: 80%;
+	margin-bottom: 2rem;
+	
+}
+
+a{ 
+  color: darkred;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+a:hover{
+  color: limegreen;
+  transition: all ease 1s;
+}
+
+a:hover:after{ 
+  content:"📊";
+}
+
+
+.Lime{
+  font-family: "Limelight", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Chart.js</title>
+        <link rel="stylesheet" type="text/css" href="style.css"/>
+    </head>
+    <body>
+       <h1 class="Lime">Gráficos complementarios</h1>
+        <p class="Lime">Más información en <a href="https://www.chartjs.org/docs/latest/getting-started/" target="_blank">Chart.js</a>, y ahora vuelve a la <a href="index.html">PORTADA</a></p>
+
+       
+  <canvas id="sec1"></canvas>
+  <canvas id="sec2"></canvas>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script>
+    new Chart("sec1", {
+    type: 'bar',
+    data: {
+      labels: ['Arica Y Parinacota', 'Antofagasta', 'Valparaíso', 'Metropolitana De Santiago', 'Biobío', 'Los Lagos'],
+      datasets: [{
+        label: 'Tasa de natalidad por Región',
+        data: [2.1, 5.6, 3.3, 6.3, 1.6, 4.7],
+        borderWidth: 1,
+         backgroundColor: [
+      'rgba(255, 159, 64, 0.2)',
+      'rgba(255, 100, 132, 0.2)',
+      'rgba(255, 212, 86, 0.2)',
+      'rgba(75, 195, 192, 0.2)',
+      'rgba(201, 203, 207, 0.2)',
+      'rgba(54, 170, 235, 0.2)',
+      'rgba(153, 102, 255, 0.2)'],
+    borderColor: [
+      'rgb(255, 159, 64)',
+      'rgb(255, 100, 132)',
+      'rgb(255, 212, 86)',
+      'rgb(75, 195, 192)',
+      'rgb(201, 203, 207)',
+      'rgb(54, 170, 235)',
+      'rgb(153, 102, 255)'],
+        
+      }]
+
+    },
+    options: {
+        layout: {
+        padding: {
+          top: 70,
+          right: 50,
+          bottom: 40,
+          left: 50
+        }
+      },
+      plugins: {
+        legend: {
+          labels: {
+            boxWidth: 0  
+          }
+        }
+      },
+      scales: {
+        y: {
+          beginAtZero: true,
+        }
+      }
+    }
+  });
+     
+     </script>
+     
+     <script>
+
+          </script>
+
+    <script>
+        new Chart("sec2", {
+            type: 'line',
+            data: {
+                labels: ['Arica Y Parinacota', 'Antofagasta', 'Valparaíso','Metropolitana De Santiago', 'Biobío'],
+                datasets: [{
+                    label: 'Tasa de dueños de perros',
+                    data: [1.1,2.3,7.1, 4.9, 8.3],
+                    fill: false,
+                    borderColor: 'rgb(200, 99, 132)',
+                    backgroundColor: 'rgba(200, 99, 132, 0.5)',
+                    tension: 0.1
+                },
+
+                {
+                    label: 'Tasa de dueños de gatos',
+                    data: [3.4, 7.9, 2.8,6.1,8.4],
+                    fill: false,
+                    borderColor: 'rgb(0, 255, 100)',
+                    backgroundColor: 'rgba(0, 225, 100, 0.5)',
+                    tension: 0.1
+                }
+
+            ]
+            },
+            options: {
+                layout: {
+        padding: {
+          top: 70,
+          right: 50,
+          bottom: 40,
+          left: 50
+        }
+      },
+                scales: {
+                    y: {
+                        beginAtZero: true
+                    }
+                }
+            }
+        });
+     </script>
+    </body>
+</html>
